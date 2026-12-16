@@ -1,0 +1,635 @@
+[
+  {
+    "id": "landing",
+    "type": "landing",
+    "title": "เกิดใหม่เป็นแพะซะแล้ว?!",
+    "text": [
+      "จะเข้าปีแพะแล้วทั้งที",
+      "ลองดูกันว่าพวกคุณจะเป็นแพะแบบไหน?!"
+    ],
+    "button": "เริ่มเป็นแพะได้!",
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/logo/static/src?t=1796981725",
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/cover/static/src?t=1796981769",
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/ctaImage:JTT0ZP/static/src?t=1796979505"
+    ]
+  },
+  {
+    "id": "v6hg7e",
+    "index": 0,
+    "type": "story",
+    "text": "ทำการถ่ายโอนวิญญาณ...",
+    "button": "เดี๋ยวๆ ถ่ายโอนอะไร?",
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/question/v6hg7e/cover/static/src?t=1796981947"
+    ]
+  },
+  {
+    "id": "1RXQkE",
+    "index": 1,
+    "type": "story",
+    "text": "อ้าว ไหงตื่นระหว่างถ่ายโอนหวัดดีนะ คุณเพิ่งถ่ายโอนวิญญาณออกจากร่างน่ะ",
+    "button": "ห๊ะ ยังไงนะ? นี่ฉันตายไปแล้วรึ?",
+    "images": []
+  },
+  {
+    "id": "7ApnXx",
+    "index": 2,
+    "type": "question",
+    "text": "อ่า ใช่ๆ... ในเมื่อคุณตื่นแล้ว ช่วยเล่าหน่อยได้ไหมว่าก่อนมาอยู่ตรงนี้คุณทำอะไรอยู่?",
+    "button": "Next",
+    "images": [],
+    "shuffled": false,
+    "options": [
+      {
+        "id": "UVYW_5",
+        "text": "เป็นเด็กเรียนที่ล่องลอย (น้อยกว่า 18 ปี)",
+        "result": null
+      },
+      {
+        "id": "8KhcS4",
+        "text": "เป็นเด็กมหาลัยที่สู้ชีวิต (18-24 ปี)",
+        "result": null
+      },
+      {
+        "id": "xOt5wl",
+        "text": "เป็นเด็กจบใหม่ตาใส (25-30 ปี)",
+        "result": null
+      },
+      {
+        "id": "DRx5DT",
+        "text": "เป็นวัยรุ่นปวดหลัง(31-35 ปี)",
+        "result": null
+      },
+      {
+        "id": "Im7GAL",
+        "text": "เป็นวัยปวดหลัง Pro Max(36-40 ปี)",
+        "result": null
+      },
+      {
+        "id": "Boc_yQ",
+        "text": "เป็นวัยใกล้เกษียณ(41-45 ปี)",
+        "result": null
+      },
+      {
+        "id": "I7Jo5X",
+        "text": "เป็นวัยพร้อมเกษียณ(46-50 ปี)",
+        "result": null
+      },
+      {
+        "id": "7yITrU",
+        "text": "เป็นวัยรุ่นเกษียณอยู่บ้าน(50 ปี+)",
+        "result": null
+      }
+    ]
+  },
+  {
+    "id": "ZE4P6A",
+    "index": 3,
+    "type": "story",
+    "text": "แต่ไม่เป็นไรนะ เรากำลังจะทำการให้คุณไปเกิดใหม่เป็น...แพะ!",
+    "button": "นี่เราอยากเกิดใหม่เป็นแพะอย่างงั้นหรือเนี้ย?",
+    "images": []
+  },
+  {
+    "id": "qcU_-W",
+    "index": 4,
+    "type": "story",
+    "text": "แพะดีนะ! แต่แพะที่จะไปเกิดใหม่ค่อนข้างที่จะ...พิเศษนิดหน่อย",
+    "button": "ขอบคุณนะ…ไม่ได้ช่วยให้ดีใจมากขึ้นเลย",
+    "images": []
+  },
+  {
+    "id": "gacU3f",
+    "index": 5,
+    "type": "story",
+    "text": "งั้นขอให้โชคดีนะ",
+    "button": "เดี๋ยว?!",
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/question/gacU3f/cover/static/src?t=1796982100"
+    ]
+  },
+  {
+    "id": "l9ZUPF",
+    "index": 6,
+    "type": "question",
+    "text": "คุณเกิดใหม่แล้วคุณยังไม่เห็นหน้าตัวเองแต่คุณนั้นก็เห็นฝูงแพะแล้ว สิ่งแรกที่คุณจะทำนั้นคืออะไร?",
+    "button": "Next",
+    "images": [],
+    "shuffled": true,
+    "options": [
+      {
+        "id": "QlOHH9",
+        "text": "ลองนับแพะในทุ่งนี้",
+        "result": "4o6xwq"
+      },
+      {
+        "id": "o5XWvL",
+        "text": "ปีนหินสูงดูลาดเลา",
+        "result": "KwvOLW"
+      },
+      {
+        "id": "VMpOmK",
+        "text": "ร้องทักเสียงดัง \"หวัดดี!\"",
+        "result": "6zP6oQ"
+      },
+      {
+        "id": "Om2EWg",
+        "text": "ไปหาหญ้าที่ดูน่าอร่อยที่สุด",
+        "result": "5P4_TV"
+      },
+      {
+        "id": "JfZjBU",
+        "text": "ดูว่ามีใครหิวหรือหนาวไหม",
+        "result": "aJ4Hw4"
+      },
+      {
+        "id": "nQLLEV",
+        "text": "หามุมเงียบๆ แล้วสังเกตก่อน",
+        "result": "-hSwDi"
+      },
+      {
+        "id": "u0FJL0",
+        "text": "ค่อยๆ เข้าไปใกล้แพะใจดี",
+        "result": "pG264Y"
+      },
+      {
+        "id": "fckTTq",
+        "text": "นอนรับแดดอุ่นๆ",
+        "result": "ZsiVcc"
+      }
+    ]
+  },
+  {
+    "id": "L2y0LJ",
+    "index": 7,
+    "type": "question",
+    "text": "ระหว่างนั้นก็มีแพะตัวหนึ่งกำลังเดินมาหาคุณ\nคิดว่ามันเข้ามาหาคุณทำไม?",
+    "button": "Next",
+    "images": [],
+    "shuffled": true,
+    "options": [
+      {
+        "id": "QlOHH9",
+        "text": "มาถามทาง เพราะเห็นว่าฉันดูรู้เรื่อง",
+        "result": "4o6xwq"
+      },
+      {
+        "id": "o5XWvL",
+        "text": "ชวนไปสำรวจเนินหลังคอก",
+        "result": "KwvOLW"
+      },
+      {
+        "id": "VMpOmK",
+        "text": "ชวนไปปาร์ตี้ฝูงคืนนี้",
+        "result": "6zP6oQ"
+      },
+      {
+        "id": "Om2EWg",
+        "text": "มาแย่งหญ้าที่ฉันกำลังกิน",
+        "result": "5P4_TV"
+      },
+      {
+        "id": "JfZjBU",
+        "text": "ถามว่ากินข้าวหรือยัง",
+        "result": "aJ4Hw4"
+      },
+      {
+        "id": "nQLLEV",
+        "text": "มายืนข้างๆ เงียบๆ ไม่พูดอะไร",
+        "result": "-hSwDi"
+      },
+      {
+        "id": "u0FJL0",
+        "text": "เอาหัวมาถูไถอ้อน",
+        "result": "pG264Y"
+      },
+      {
+        "id": "fckTTq",
+        "text": "มานอนข้างๆ แล้วหลับไปด้วยกัน",
+        "result": "ZsiVcc"
+      }
+    ]
+  },
+  {
+    "id": "yBcclW",
+    "index": 8,
+    "type": "story",
+    "text": "คุณเริ่มรู้จักแพะเหล่านี้มากขึ้น...\nแม้คุณจะยังงงๆ อยู่ก็ตาม",
+    "button": "จร๊ะ",
+    "images": []
+  },
+  {
+    "id": "uJVSFO",
+    "index": 9,
+    "type": "question",
+    "text": "จู่ๆ ก็เห็นกองหญ้าสั่นไหว คุณจะ!!!!!",
+    "button": "Next",
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/question/uJVSFO/cover/static/src?t=1796982278"
+    ],
+    "shuffled": true,
+    "options": [
+      {
+        "id": "QlOHH9",
+        "text": "ดันแพะตัวอื่นไปไว้ข้างหลัง",
+        "result": "4o6xwq"
+      },
+      {
+        "id": "o5XWvL",
+        "text": "กระโดดขึ้นหินดูให้ชัด",
+        "result": "KwvOLW"
+      },
+      {
+        "id": "VMpOmK",
+        "text": "ร้องดังๆ ให้ทั้งฝูงรู้",
+        "result": "6zP6oQ"
+      },
+      {
+        "id": "Om2EWg",
+        "text": "สงสัยว่าในนั้นมีของกินไหม",
+        "result": "5P4_TV"
+      },
+      {
+        "id": "JfZjBU",
+        "text": "วิ่งไปเฝ้าทางเข้าคอก",
+        "result": "aJ4Hw4"
+      },
+      {
+        "id": "nQLLEV",
+        "text": "ยืนนิ่งแล้วหายใจลึกๆ",
+        "result": "-hSwDi"
+      },
+      {
+        "id": "u0FJL0",
+        "text": "หลบหลังแพะเพื่อนสนิท",
+        "result": "pG264Y"
+      },
+      {
+        "id": "fckTTq",
+        "text": "พลิกตัวแกล้งหลับต่อ",
+        "result": "ZsiVcc"
+      }
+    ]
+  },
+  {
+    "id": "IBGG7r",
+    "index": 10,
+    "type": "story",
+    "text": "อ๋อ...ก็แค่หมา...\nโถ่! ทำเป็นแพะตาขาวไปได้",
+    "button": "อ้าว... ด่ากันเฉย",
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/question/IBGG7r/cover/static/src?t=1796982373"
+    ]
+  },
+  {
+    "id": "PzbrOh",
+    "index": 11,
+    "type": "question",
+    "text": "หมากำลังทักทายคุณ....\nคุณจะทำยังไงต่อดีล่ะ?",
+    "button": "Next",
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/question/PzbrOh/cover/static/src?t=1796982414"
+    ],
+    "shuffled": true,
+    "options": [
+      {
+        "id": "QlOHH9",
+        "text": "แนะนำตัวเองและแนะนำทั้งฝูง",
+        "result": "4o6xwq"
+      },
+      {
+        "id": "o5XWvL",
+        "text": "ถามว่ามาจากไหน ข้างนอกมีอะไรบ้าง",
+        "result": "KwvOLW"
+      },
+      {
+        "id": "VMpOmK",
+        "text": "ชวนมาเล่นกับฝูง",
+        "result": "6zP6oQ"
+      },
+      {
+        "id": "Om2EWg",
+        "text": "ดมว่ามีขนมติดตัวมาไหม",
+        "result": "5P4_TV"
+      },
+      {
+        "id": "JfZjBU",
+        "text": "เอาน้ำกับฟางมาต้อนรับ",
+        "result": "aJ4Hw4"
+      },
+      {
+        "id": "nQLLEV",
+        "text": "พยักหน้าทักอย่างสุภาพแล้วเว้นระยะนิดหน่อย",
+        "result": "-hSwDi"
+      },
+      {
+        "id": "u0FJL0",
+        "text": "ให้มันดม แล้วลูบหัวมันกลับ",
+        "result": "pG264Y"
+      },
+      {
+        "id": "fckTTq",
+        "text": "โบกกีบทักโดยไม่ลุก",
+        "result": "ZsiVcc"
+      }
+    ]
+  },
+  {
+    "id": "iy8jVj",
+    "index": 12,
+    "type": "story",
+    "text": "มันแค่ทักทาย จะตกใจอะไรนักหนา~",
+    "button": "ก็มันน่ากลัวนี่...",
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/question/iy8jVj/cover/static/src?t=1796982441"
+    ]
+  },
+  {
+    "id": "ObaQ0X",
+    "index": 13,
+    "type": "question",
+    "text": "หมานั้นนำทางคุณไปเจออะไรมากมาย สิ่งที่คุณเห็นสะดุดตาพร้อมหยิบสิ่งนั้นมาติดตัวไว้",
+    "button": "Next",
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/question/ObaQ0X/cover/static/src?t=1796982621"
+    ],
+    "shuffled": true,
+    "options": [
+      {
+        "id": "QlOHH9",
+        "text": "แผนที่ของทุ่งนี้",
+        "result": "4o6xwq"
+      },
+      {
+        "id": "o5XWvL",
+        "text": "กระเป๋าเป้ใบเล็ก",
+        "result": "KwvOLW"
+      },
+      {
+        "id": "VMpOmK",
+        "text": "กระดิ่ง",
+        "result": "6zP6oQ"
+      },
+      {
+        "id": "Om2EWg",
+        "text": "ถุงขนมไส้อะไรก็ไม่รู้",
+        "result": "5P4_TV"
+      },
+      {
+        "id": "JfZjBU",
+        "text": "โคมไฟสีแดง",
+        "result": "aJ4Hw4"
+      },
+      {
+        "id": "nQLLEV",
+        "text": "ธูปหอมหนึ่งดอก",
+        "result": "-hSwDi"
+      },
+      {
+        "id": "u0FJL0",
+        "text": "หมอนไม่นุ่ม",
+        "result": "pG264Y"
+      },
+      {
+        "id": "fckTTq",
+        "text": "แว่นกันแดดอันจิ๋ว",
+        "result": "ZsiVcc"
+      }
+    ]
+  },
+  {
+    "id": "5JV8vm",
+    "index": 14,
+    "type": "question",
+    "text": "คุณเดินไปพร้อมกับหมาและเห็นลานหนึ่งที่เต็มไปด้วยแพะที่ดูยังไงก็เด่นกว่าแพะทั่วไป\nทำให้คุณนั้นพูดออกมาว่า!",
+    "button": "Next",
+    "images": [],
+    "shuffled": true,
+    "options": [
+      {
+        "id": "QlOHH9",
+        "text": "ใครเป็นหัวหน้าที่นี่?",
+        "result": "4o6xwq"
+      },
+      {
+        "id": "o5XWvL",
+        "text": "ว้าว ขึ้นไปอยู่ตรงนั้นได้ยังไง?",
+        "result": "KwvOLW"
+      },
+      {
+        "id": "VMpOmK",
+        "text": "เฮ้! ขอแจมด้วยคน!",
+        "result": "6zP6oQ"
+      },
+      {
+        "id": "Om2EWg",
+        "text": "ที่นี่มีของกินไหม?",
+        "result": "5P4_TV"
+      },
+      {
+        "id": "JfZjBU",
+        "text": "ทุกคนกินข้าวกันหรือยัง?",
+        "result": "aJ4Hw4"
+      },
+      {
+        "id": "nQLLEV",
+        "text": "... ที่นี่สงบดีจัง",
+        "result": "-hSwDi"
+      },
+      {
+        "id": "u0FJL0",
+        "text": "ทุกตัวดูใจดีจัง!",
+        "result": "pG264Y"
+      },
+      {
+        "id": "fckTTq",
+        "text": "มีที่นอนรับแดดว่างไหม?",
+        "result": "ZsiVcc"
+      }
+    ]
+  },
+  {
+    "id": "JnW7ra",
+    "index": 15,
+    "type": "question",
+    "text": "และเหล่าแพะก็เข้ามาหาคุณพร้อมกับให้สิ่งหนึ่งกับคุณ\nคุณเลือกที่จะให้สิ่งที่คุณเก็บมาแลกกับสิ่งนั้น และสิ่งที่ได้มาจากการแลกนั้นก็คือ...",
+    "button": "Next",
+    "images": [],
+    "shuffled": true,
+    "options": [
+      {
+        "id": "QlOHH9",
+        "text": "นกหวีด",
+        "result": "4o6xwq"
+      },
+      {
+        "id": "o5XWvL",
+        "text": "เข็มทิศ",
+        "result": "KwvOLW"
+      },
+      {
+        "id": "VMpOmK",
+        "text": "โทรโข่ง",
+        "result": "6zP6oQ"
+      },
+      {
+        "id": "Om2EWg",
+        "text": "ตะกร้าขนมที่ไม่มีวันหมด",
+        "result": "5P4_TV"
+      },
+      {
+        "id": "JfZjBU",
+        "text": "หม้อใบใหญ่",
+        "result": "aJ4Hw4"
+      },
+      {
+        "id": "nQLLEV",
+        "text": "กาน้ำชา",
+        "result": "-hSwDi"
+      },
+      {
+        "id": "u0FJL0",
+        "text": "ผ้าห่มอุ่นๆ",
+        "result": "pG264Y"
+      },
+      {
+        "id": "fckTTq",
+        "text": "หมอน",
+        "result": "ZsiVcc"
+      }
+    ]
+  },
+  {
+    "id": "tC8-wv",
+    "index": 16,
+    "type": "story",
+    "text": "หมาขำในคำตอบของคุณเลยบอกว่าคุณไม่ใช่แพะตัวเดียวที่เกิดใหม่",
+    "button": "เอ้า?!",
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/question/tC8-wv/cover/static/src?t=1796982671"
+    ]
+  },
+  {
+    "id": "LWjMfk",
+    "index": 17,
+    "type": "story",
+    "text": "แล้วหมาก็แอบสังเกตพฤติกรรมแล้วว่าคุณนั้นเป็นแพะที่เด่น เหมาะสมกับตำแหน่งใหม่ พร้อมบัดดี้อีกสองคนที่จะคอยซัพพอร์ตคุณแบบเต็มที่",
+    "button": "ห๊ะ?!",
+    "images": []
+  },
+  {
+    "id": "Jp8aEx",
+    "index": 18,
+    "type": "story",
+    "text": "ขอให้สนุกกับตำแหน่งแพะใหม่นะ😆!!",
+    "button": "เดี๋ยวๆๆๆ",
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/question/Jp8aEx/cover/static/src?t=1796982694"
+    ]
+  },
+  {
+    "id": "result-4o6xwq",
+    "type": "result",
+    "text": "และคุณก็คือ...แพะนำทาง!",
+    "buttons": [
+      "Download",
+      "Share",
+      "Play again"
+    ],
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/results/4o6xwq/cover/static/src?t=1796979974"
+    ]
+  },
+  {
+    "id": "result-5P4_TV",
+    "type": "result",
+    "text": "และคุณก็คือ...แพะชิมทาง!",
+    "buttons": [
+      "Download",
+      "Share",
+      "Play again"
+    ],
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/results/5P4_TV/cover/static/src?t=1796980206"
+    ]
+  },
+  {
+    "id": "result-6zP6oQ",
+    "type": "result",
+    "text": "และคุณก็คือ...แพะเสียงก้อง!",
+    "buttons": [
+      "Download",
+      "Share",
+      "Play again"
+    ],
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/results/6zP6oQ/cover/static/src?t=1796980102"
+    ]
+  },
+  {
+    "id": "result-KwvOLW",
+    "type": "result",
+    "text": "และคุณก็คือ...แพะยอดผา!",
+    "buttons": [
+      "Download",
+      "Share",
+      "Play again"
+    ],
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/results/KwvOLW/cover/static/src?t=1796980062"
+    ]
+  },
+  {
+    "id": "result-ZsiVcc",
+    "type": "result",
+    "text": "และคุณก็คือ...แพะรับแดด!",
+    "buttons": [
+      "Download",
+      "Share",
+      "Play again"
+    ],
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/results/ZsiVcc/cover/static/src?t=1796980777"
+    ]
+  },
+  {
+    "id": "result-aJ4Hw4",
+    "type": "result",
+    "text": "และคุณก็คือ...แพะเตาอุ่น!",
+    "buttons": [
+      "Download",
+      "Share",
+      "Play again"
+    ],
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/results/aJ4Hw4/cover/static/src?t=1796980291"
+    ]
+  },
+  {
+    "id": "result-hSwDi",
+    "type": "result",
+    "text": "และคุณก็คือ...แพะควันธูป!",
+    "buttons": [
+      "Download",
+      "Share",
+      "Play again"
+    ],
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/results/-hSwDi/cover/static/src?t=1796980661"
+    ]
+  },
+  {
+    "id": "result-pG264Y",
+    "type": "result",
+    "text": "และคุณก็คือ...แพะขนนุ่ม!",
+    "buttons": [
+      "Download",
+      "Share",
+      "Play again"
+    ],
+    "images": [
+      "https://r2.ooopenlab.cc/3j7GAkAI08NMkZjWDMOJZWi1jhF3/quizzes/6rQ6zQsqyOM1ZvfcjSvb/results/pG264Y/cover/static/src?t=1796980714"
+    ]
+  }
+]
